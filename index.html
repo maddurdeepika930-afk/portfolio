@@ -1,0 +1,1101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Premium SaaS-inspired Portfolio of a Senior Frontend Developer & UI/UX Architect. Highlights engineering milestones, interactive project dashboards, and design systems.">
+  <meta name="keywords"
+    content="Frontend Developer, UI/UX Designer, Portfolio, SaaS Design, Web Application, AI projects, HTML5, CSS3, JavaScript">
+  <meta name="author" content="Portfolio Developer">
+  <title>Developer.IO &mdash; Premium SaaS Portfolio & Creative Lab</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/images/profile.png">
+
+  <!-- FontAwesome for Premium Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Main Base Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Component Stylesheets -->
+  <link rel="stylesheet" href="css/components/navigation.css">
+  <link rel="stylesheet" href="css/components/hero.css">
+  <link rel="stylesheet" href="css/components/about.css">
+  <link rel="stylesheet" href="css/components/skills.css">
+  <link rel="stylesheet" href="css/components/projects.css">
+  <link rel="stylesheet" href="css/components/experience.css">
+  <link rel="stylesheet" href="css/components/creative.css">
+  <link rel="stylesheet" href="css/components/testimonials.css">
+  <link rel="stylesheet" href="css/components/resume.css">
+  <link rel="stylesheet" href="css/components/contact.css">
+  <link rel="stylesheet" href="css/components/footer.css">
+  <link rel="stylesheet" href="css/components/cursor.css">
+  <link rel="stylesheet" href="css/components/loading.css">
+</head>
+
+<body>
+
+  <!-- 1. Interactive Custom Cursor -->
+  <div class="custom-cursor" id="ui-custom-cursor">
+    <div class="cursor-dot"></div>
+    <div class="cursor-ring"></div>
+  </div>
+
+  <!-- 2. Smooth Scroll Progress Indicator -->
+  <div class="scroll-progress-container">
+    <div class="scroll-progress-bar" id="ui-scroll-progress"></div>
+  </div>
+
+  <!-- 3. Spotlight Mouse Tracking Follower Overlay -->
+  <div class="spotlight-overlay"></div>
+
+  <!-- 4. Background Aurora Ambient Glow Effects -->
+  <div class="aurora-container">
+    <div class="aurora aurora-1"></div>
+    <div class="aurora aurora-2"></div>
+    <div class="aurora aurora-3"></div>
+  </div>
+
+  <!-- 5. High-Tech Preloader -->
+  <div class="preloader" id="ui-preloader">
+    <div class="preloader-content">
+      <div class="preloader-spinner-box">
+        <div class="preloader-circle"></div>
+        <div class="preloader-circle-inner"></div>
+      </div>
+      <div class="preloader-percentage" id="ui-load-percent">0%</div>
+      <div class="preloader-text-status" id="ui-load-status">Initializing systems...</div>
+    </div>
+  </div>
+
+  <!-- 6. Sticky Header & Glassmorphic Navigation -->
+  <header class="header" id="ui-header">
+    <div class="container nav-container">
+      <a href="#home" class="logo" id="nav-logo">
+        <div class="logo-dot"></div>
+        NEWLOGO<span>2.o</span>
+      </a>
+
+      <!-- Mobile hamburger toggle button -->
+      <button class="mobile-toggle" id="ui-mobile-toggle" aria-label="Toggle Navigation Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav-menu" id="ui-nav-menu">
+        <a href="#home" class="nav-link active" id="link-home">Home</a>
+        <a href="#about" class="nav-link" id="link-about">About</a>
+        <a href="#skills" class="nav-link" id="link-skills">Skills</a>
+        <a href="#projects" class="nav-link" id="link-projects">Projects</a>
+        <a href="#experience" class="nav-link" id="link-experience">Experience</a>
+        <a href="#creative" class="nav-link" id="link-creative">Creative</a>
+        <a href="#testimonials" class="nav-link" id="link-testimonials">Reviews</a>
+        <a href="#resume" class="nav-link" id="link-resume">Resume</a>
+        <a href="#contact" class="nav-link" id="link-contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#contact" class="btn btn-accent btn-magnetic" id="header-cta">
+          <span class="btn-inner">Hire Me</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content Areas -->
+  <main>
+
+    <!-- Section 1: Hero Landing (Immersive and Futuristic) -->
+    <section class="hero" id="home">
+      <!-- Star/node particle canvas background -->
+      <div class="hero-bg-particles">
+        <canvas id="particles-canvas"></canvas>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="hero-tag">
+            <div class="hero-tag-dot"></div>
+            Available for Internships 2026
+          </div>
+          <h1 class="hero-title">
+            Crafting Digital<br>
+            <span class="highlight">SaaS Experiences</span>
+          </h1>
+
+          <!-- Typing Switcher Role Panel -->
+          <div class="hero-typing" id="ui-role-switcher">
+            I'm a <span class="typing-text"></span><span class="cursor">|</span>
+          </div>
+
+          <p class="hero-desc">
+            A Senior-focused Frontend Engineer and UI/UX Architect who builds interactive web platforms, fluid design
+            systems, and intelligent user workflows. Bridging the gap between raw backend computations and premium
+            front-end fidelity.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary btn-magnetic" id="hero-btn-projects">
+              <span class="btn-inner">View Projects <i class="fa-solid fa-arrow-right"
+                  style="margin-left: 8px;"></i></span>
+            </a>
+            <a href="assets/documents/resume.pdf" class="btn btn-secondary btn-magnetic" id="hero-btn-resume" download>
+              <span class="btn-inner"><i class="fa-solid fa-download" style="margin-right: 8px;"></i> Resume</span>
+            </a>
+            <a href="#contact" class="btn btn-accent btn-magnetic" id="hero-btn-contact">
+              <span class="btn-inner">Get In Touch</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <!-- Orbital glowing elements -->
+          <div class="avatar-orbital">
+            <div class="orbit orbit-1">
+              <div class="orbit-node orbit-node-1"></div>
+            </div>
+            <div class="orbit orbit-2">
+              <div class="orbit-node orbit-node-2"></div>
+            </div>
+
+            <!-- Dynamic profile sphere -->
+            <div class="avatar-sphere">
+              <div class="avatar-image-container">
+                <img src="assets/images/profile.png" alt="Developer Profile Avatar" class="avatar-image">
+              </div>
+            </div>
+          </div>
+
+          <!-- Background Floating Shapes -->
+          <div class="floating-elements">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: About Me (Interactive timeline card modules) -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title">The Architect Behind</h2>
+          <p class="section-subtitle">Bridging conceptual designs and high-performance frontend engineering with clean
+            design tokens.</p>
+        </div>
+
+        <div class="about-grid">
+          <!-- Left introduction card -->
+          <div class="about-intro-card glass reveal" id="about-card-intro">
+            <h3 class="about-intro-title">Who I Am</h3>
+            <p class="about-intro-desc">
+              I am a Frontend Developer and UI/UX Architect dedicated to building software that looks spectacular and
+              loads instantly. I treat UI layouts with the precision of a visual designer and write backend-integrated
+              code with the efficiency of a system engineer.
+            </p>
+            <p class="about-intro-desc">
+              Driven by a curiosity for interactive animation, I focus on constructing glassmorphic interfaces, canvas
+              particles, smooth motion layouts, and AI-enabled widgets that keep users engaged and delighted.
+            </p>
+            <div class="about-highlights">
+              <div class="highlight-card glass">
+                <div class="highlight-icon"><i class="fa-solid fa-circle-nodes"></i></div>
+                <h4 class="highlight-title">Systematic UI</h4>
+                <p class="highlight-desc">Building modular tokens & custom grids.</p>
+              </div>
+              <div class="highlight-card glass">
+                <div class="highlight-icon"><i class="fa-solid fa-bolt"></i></div>
+                <h4 class="highlight-title">Optimized Code</h4>
+                <p class="highlight-desc">Ensuring fast paints & layout passes.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Tabbed panels -->
+          <div class="about-tabs-container reveal" id="about-tabs-block">
+            <div class="about-tabs-header">
+              <button class="about-tab-btn active" data-tab="tab-intro" id="tab-btn-intro">Story & Goals</button>
+              <button class="about-tab-btn" data-tab="tab-education" id="tab-btn-education">Education</button>
+              <button class="about-tab-btn" data-tab="tab-aspirations" id="tab-btn-aspirations">Aspirations</button>
+            </div>
+
+            <!-- Tab 1: Story -->
+            <div class="about-tab-panel active" id="tab-intro">
+              <div class="timeline-card glass">
+                <span class="timeline-year">CAREER VISION</span>
+                <h4 class="timeline-title">Fusing Creative Artistry & Hard Engineering</h4>
+                <p class="about-intro-desc">
+                  My goal is to develop platforms where aesthetic design and technical logic intersect. I write
+                  well-documented, semantic codebases that scale smoothly across viewports, using performance
+                  optimizations like layout virtualization and dynamic asset imports.
+                </p>
+                <p class="about-intro-desc">
+                  I aim to lead creative technical teams that launch immersive, interactive platforms, setting new
+                  benchmarks on showcase sites like Awwwards and Dribbble.
+                </p>
+              </div>
+            </div>
+
+            <!-- Tab 2: Education -->
+            <div class="about-tab-panel" id="tab-education">
+              <div class="timeline-list">
+                <div class="timeline-item">
+                  <div class="timeline-dot"></div>
+                  <div class="timeline-card glass">
+                    <span class="timeline-year">2023 - 2027</span>
+                    <h4 class="timeline-title">B.Tech in Computer Science & Engineering</h4>
+                    <p class="timeline-inst">Technological Institute of Technology &mdash; GPA: 9.2/10</p>
+                    <p class="highlight-desc">Focusing on Software Architecture, Web Standards, Graphics, and Advanced
+                      HCI Design.</p>
+                  </div>
+                </div>
+                <div class="timeline-item">
+                  <div class="timeline-dot"></div>
+                  <div class="timeline-card glass">
+                    <span class="timeline-year">2024</span>
+                    <h4 class="timeline-title">Specialization in Advanced UI/UX & Interaction Design</h4>
+                    <p class="timeline-inst">Design Lab Academy Certification</p>
+                    <p class="highlight-desc">Mastered user research methodologies, design tokens, visual hierarchy, and
+                      animation curves.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Tab 3: Aspirations -->
+            <div class="about-tab-panel" id="tab-aspirations">
+              <div class="timeline-card glass">
+                <span class="timeline-year">INTERNSHIP DRIVE 2026</span>
+                <h4 class="timeline-title">Targeting High-Growth SaaS Teams</h4>
+                <p class="about-intro-desc">
+                  I am actively seeking software engineering and UX developer internship opportunities where I can apply
+                  my skills in responsive web design, interactive web animations, and component styling.
+                </p>
+                <p class="about-intro-desc">
+                  I want to work with teams that prioritize clean visual design, modular architectures, and fast
+                  performance, helping to scale applications from ideas to products.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Skills (Categorized items and interactive orbs) -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title">Technical Competence</h2>
+          <p class="section-subtitle">A curated set of technologies and design systems I master to build
+            high-performance applications.</p>
+        </div>
+
+        <!-- Progress meters categorized -->
+        <div class="skills-categories">
+          <!-- Category 1: Frontend -->
+          <div class="skills-category-card glass reveal" id="skill-cat-frontend">
+            <h3 class="skills-category-title"><i class="fa-solid fa-code"></i> Frontend Stack</h3>
+            <div class="skills-list">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">HTML5 / CSS3 / ES6+</span>
+                  <span class="skill-percentage">95%</span>
+                </div>
+                <div class="skill-progress-bg">
+                  <div class="skill-progress-fill" data-width="95%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">React.js / Next.js</span>
+                  <span class="skill-percentage">90%</span>
+                </div>
+                <div class="skill-progress-bg">
+                  <div class="skill-progress-fill" data-width="90%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Vue.js / Vite</span>
+                  <span class="skill-percentage">80%</span>
+                </div>
+                <div class="skill-progress-bg">
+                  <div class="skill-progress-fill" data-width="80%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 2: Programming / Systems -->
+          <div class="skills-category-card glass reveal" id="skill-cat-programming">
+            <h3 class="skills-category-title"><i class="fa-solid fa-terminal"></i> Programming</h3>
+            <div class="skills-list">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">JavaScript / TypeScript</span>
+                  <span class="skill-percentage">90%</span>
+                </div>
+                <div class="skill-progress-bg">
+                  <div class="skill-progress-fill" data-width="90%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Python / Node.js</span>
+                  <span class="skill-percentage">85%</span>
+                </div>
+                <div class="skill-progress-bg">
+                  <div class="skill-progress-fill" data-width="85%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Java / C++</span>
+                  <span class="skill-percentage">75%</span>
+                </div>
+                <div class="skill-progress-bg">
+                  <div class="skill-progress-fill" data-width="75%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 3: AI/ML & Databases -->
+          <div class="skills-category-card glass reveal" id="skill-cat-aiml">
+            <h3 class="skills-category-title"><i class="fa-solid fa-brain"></i> AI & Database</h3>
+            <div class="skills-list">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">OpenAI API / LangChain</span>
+                  <span class="skill-percentage">85%</span>
+                </div>
+                <div class="skill-progress-bg">
+                  <div class="skill-progress-fill" data-width="85%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">PyTorch / Pandas</span>
+                  <span class="skill-percentage">70%</span>
+                </div>
+                <div class="skill-progress-bg">
+                  <div class="skill-progress-fill" data-width="70%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">MongoDB / PostgreSQL</span>
+                  <span class="skill-percentage">80%</span>
+                </div>
+                <div class="skill-progress-bg">
+                  <div class="skill-progress-fill" data-width="80%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hoverable Interactive Skill Orbs -->
+        <div class="skill-orbs-container reveal">
+          <div class="skill-orb" data-proficiency="Advanced &bull; 95%" id="orb-html">
+            <i class="fa-brands fa-html5 skill-orb-icon"></i>
+            <span class="skill-orb-name">HTML5</span>
+          </div>
+          <div class="skill-orb" data-proficiency="Advanced &bull; 95%" id="orb-css">
+            <i class="fa-brands fa-css3-alt skill-orb-icon"></i>
+            <span class="skill-orb-name">CSS3</span>
+          </div>
+          <div class="skill-orb" data-proficiency="Advanced &bull; 90%" id="orb-js">
+            <i class="fa-brands fa-js skill-orb-icon"></i>
+            <span class="skill-orb-name">JavaScript</span>
+          </div>
+          <div class="skill-orb" data-proficiency="Advanced &bull; 90%" id="orb-react">
+            <i class="fa-brands fa-react skill-orb-icon"></i>
+            <span class="skill-orb-name">React</span>
+          </div>
+          <div class="skill-orb" data-proficiency="Intermediate &bull; 85%" id="orb-node">
+            <i class="fa-brands fa-node-js skill-orb-icon"></i>
+            <span class="skill-orb-name">Node.js</span>
+          </div>
+          <div class="skill-orb" data-proficiency="Advanced &bull; 85%" id="orb-python">
+            <i class="fa-brands fa-python skill-orb-icon"></i>
+            <span class="skill-orb-name">Python</span>
+          </div>
+          <div class="skill-orb" data-proficiency="Intermediate &bull; 80%" id="orb-git">
+            <i class="fa-brands fa-git-alt skill-orb-icon"></i>
+            <span class="skill-orb-name">Git</span>
+          </div>
+          <div class="skill-orb" data-proficiency="Advanced &bull; 90%" id="orb-figma">
+            <i class="fa-brands fa-figma skill-orb-icon"></i>
+            <span class="skill-orb-name">Figma</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Projects Showcase (Premium mockups with active filter controls) -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title">Projects Showcase</h2>
+          <p class="section-subtitle">Real-world applications and engineering systems built with premium interfaces and
+            metrics tracking.</p>
+        </div>
+
+        <!-- Project categories filtering tab -->
+        <div class="projects-filter reveal">
+          <button class="filter-btn active" data-filter="all" id="filter-btn-all">All Projects</button>
+          <button class="filter-btn" data-filter="featured" id="filter-btn-featured">Featured</button>
+          <button class="filter-btn" data-filter="internship" id="filter-btn-internship">Internship</button>
+          <button class="filter-btn" data-filter="academic" id="filter-btn-academic">Academic</button>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1: Featured -->
+          <div class="project-card glass reveal" data-category="featured" id="card-proj-1">
+            <span class="project-badge">Featured</span>
+            <div class="project-image-wrapper">
+              <img src="assets/images/project1.png" alt="SaaS Metrics Dashboard screenshot" class="project-image">
+            </div>
+            <div class="project-details">
+              <h3 class="project-title">Nexus Analytics Dashboard</h3>
+              <p class="project-desc">A premium SaaS analytics dashboard that aggregates active user coordinates,
+                network bandwidth, and payment flows in real-time. Created to optimize frontend paints and render
+                sequences.</p>
+
+              <!-- Tech tags -->
+              <div class="project-tech">
+                <span class="tech-tag">React.js</span>
+                <span class="tech-tag">Vite</span>
+                <span class="tech-tag">Chart.js</span>
+                <span class="tech-tag">WebSockets</span>
+              </div>
+
+              <!-- SaaS Metrics grid tracker -->
+              <div class="project-stats">
+                <div class="stat-item">
+                  <div class="stat-val">120ms</div>
+                  <div class="stat-lbl">Load Time</div>
+                </div>
+                <div class="stat-item">
+                  <div class="stat-val">99.9%</div>
+                  <div class="stat-lbl">Uptime</div>
+                </div>
+                <div class="stat-item">
+                  <div class="stat-val">50k+</div>
+                  <div class="stat-lbl">Sessions</div>
+                </div>
+              </div>
+
+              <div class="project-links">
+                <a href="https://github.com" target="_blank" class="project-link" id="proj1-github"><i
+                    class="fa-brands fa-github"></i> Source</a>
+                <a href="#" class="project-link project-link-primary" id="proj1-demo"><i
+                    class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 2: Internship -->
+          <div class="project-card glass reveal" data-category="internship" id="card-proj-2">
+            <span class="project-badge">Internship</span>
+            <div class="project-image-wrapper">
+              <img src="assets/images/project2.png" alt="Neural Chat assistant interface screenshot"
+                class="project-image">
+            </div>
+            <div class="project-details">
+              <h3 class="project-title">Aether Neural Assistant</h3>
+              <p class="project-desc">An AI-powered conversational application deployed during a UX engineering role.
+                Features custom streaming outputs, context memory caching, and a responsive layout system.</p>
+
+              <div class="project-tech">
+                <span class="tech-tag">Next.js</span>
+                <span class="tech-tag">LangChain</span>
+                <span class="tech-tag">OpenAI</span>
+                <span class="tech-tag">Tailwind</span>
+              </div>
+
+              <div class="project-stats">
+                <div class="stat-item">
+                  <div class="stat-val">96%</div>
+                  <div class="stat-lbl">Accuracy</div>
+                </div>
+                <div class="stat-item">
+                  <div class="stat-val">0.4s</div>
+                  <div class="stat-lbl">Latency</div>
+                </div>
+                <div class="stat-item">
+                  <div class="stat-val">10k+</div>
+                  <div class="stat-lbl">Users</div>
+                </div>
+              </div>
+
+              <div class="project-links">
+                <a href="https://github.com" target="_blank" class="project-link" id="proj2-github"><i
+                    class="fa-brands fa-github"></i> Source</a>
+                <a href="#" class="project-link project-link-primary" id="proj2-demo"><i
+                    class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 3: Academic -->
+          <div class="project-card glass reveal" data-category="academic" id="card-proj-3">
+            <span class="project-badge">Academic</span>
+            <div class="project-image-wrapper">
+              <img src="assets/images/project3.png" alt="Kanban task manager board screenshot" class="project-image">
+            </div>
+            <div class="project-details">
+              <h3 class="project-title">Apex Task Management</h3>
+              <p class="project-desc">A premium academic project modeling a collaboration dashboard. Features smooth
+                drag-and-drop actions, local-storage state sync, and glowing status tags for workflow efficiency.</p>
+
+              <div class="project-tech">
+                <span class="tech-tag">HTML5</span>
+                <span class="tech-tag">Vanilla CSS</span>
+                <span class="tech-tag">ES6 JavaScript</span>
+                <span class="tech-tag">LocalDB</span>
+              </div>
+
+              <div class="project-stats">
+                <div class="stat-item">
+                  <div class="stat-val">100%</div>
+                  <div class="stat-lbl">Client Sync</div>
+                </div>
+                <div class="stat-item">
+                  <div class="stat-val">60 FPS</div>
+                  <div class="stat-lbl">Transitions</div>
+                </div>
+                <div class="stat-item">
+                  <div class="stat-val">Offline</div>
+                  <div class="stat-lbl">Database</div>
+                </div>
+              </div>
+
+              <div class="project-links">
+                <a href="https://github.com" target="_blank" class="project-link" id="proj3-github"><i
+                    class="fa-brands fa-github"></i> Source</a>
+                <a href="#" class="project-link project-link-primary" id="proj3-demo"><i
+                    class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Experience Journey (Vertical filling scroll line) -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title">Professional Milestones</h2>
+          <p class="section-subtitle">A chronological track of roles, internships, and engineering contributions.</p>
+        </div>
+
+        <div class="experience-timeline">
+          <!-- Central neon filled bar -->
+          <div class="experience-progress-line"></div>
+
+          <!-- Experience Block 1 -->
+          <div class="experience-block experience-block-right reveal" id="exp-block-1">
+            <div class="experience-node"></div>
+            <div class="experience-item">
+              <div class="experience-card glass">
+                <div class="experience-header">
+                  <div class="experience-title-group">
+                    <h3 class="experience-role">Creative Technologist Intern</h3>
+                    <span class="experience-company">Stripe Creative Labs</span>
+                  </div>
+                  <span class="experience-duration">Summer 2025</span>
+                </div>
+                <p class="experience-desc">Worked closely with product architects to prototyping next-gen design modules
+                  and interactive visual elements. Optimized web paints to achieve high-performance results.</p>
+                <ul class="experience-achievements">
+                  <li>Prototyped 5 interactive landing modules using custom Canvas tools.</li>
+                  <li>Re-architected CSS stylesheets, improving load speeds by 24%.</li>
+                  <li>Received performance awards for modular styling design tokens.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Experience Block 2 -->
+          <div class="experience-block experience-block-left reveal" id="exp-block-2">
+            <div class="experience-node"></div>
+            <div class="experience-item">
+              <div class="experience-card glass">
+                <div class="experience-header">
+                  <div class="experience-title-group">
+                    <h3 class="experience-role">Frontend UI Developer</h3>
+                    <span class="experience-company">Linear Dynamics Lab</span>
+                  </div>
+                  <span class="experience-duration">Winter 2024</span>
+                </div>
+                <p class="experience-desc">Contributed to building the company's internal design token documentation
+                  system. Coded layout interfaces and dashboard components.</p>
+                <ul class="experience-achievements">
+                  <li>Implemented 15+ interactive React components in the internal design library.</li>
+                  <li>Reduced layout bugs by 40% using defensive layout planning.</li>
+                  <li>Collaborated with design architects to align component mockups with codebase outputs.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Experience Block 3 -->
+          <div class="experience-block experience-block-right reveal" id="exp-block-3">
+            <div class="experience-node"></div>
+            <div class="experience-item">
+              <div class="experience-card glass">
+                <div class="experience-header">
+                  <div class="experience-title-group">
+                    <h3 class="experience-role">Lead UI Developer</h3>
+                    <span class="experience-company">Open Source Development Guild</span>
+                  </div>
+                  <span class="experience-duration">2023 - Present</span>
+                </div>
+                <p class="experience-desc">Leading developers to create modern interfaces for student collaborative
+                  forums. Directing layout standards and frontend structures.</p>
+                <ul class="experience-achievements">
+                  <li>Coordinated development cycles for a community forum with 2,000+ active students.</li>
+                  <li>Conducted architectural reviews of HTML, CSS, and JS files.</li>
+                  <li>Standardized the use of semantic elements for improved SEO index rankings.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 6: Creative Showcase ("Things I Love Building") -->
+    <section class="section" id="creative">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title">Things I Love Building</h2>
+          <p class="section-subtitle">Explorations and development hobbies that expand beyond typical academic
+            coursework.</p>
+        </div>
+
+        <div class="creative-grid">
+          <!-- Card 1: AI -->
+          <div class="creative-card glass reveal" data-category="ai" id="creative-card-1">
+            <div class="creative-header">
+              <div class="creative-icon-box"><i class="fa-solid fa-robot"></i></div>
+              <span class="creative-label">AI Platforms</span>
+            </div>
+            <h3 class="creative-title">Intelligent Widgets</h3>
+            <p class="creative-desc">Building autonomous assistants that retrieve database records, summarize documents,
+              and interact via voice interfaces. Fusing Large Language Model streams with modern glass interfaces.</p>
+            <ul class="creative-features">
+              <li>Streamed JSON parser tools</li>
+              <li>Agentic task planning pipelines</li>
+              <li>Dynamic context length adjustments</li>
+            </ul>
+          </div>
+
+          <!-- Card 2: Web Applications -->
+          <div class="creative-card glass reveal" data-category="web" id="creative-card-2">
+            <div class="creative-header">
+              <div class="creative-icon-box"><i class="fa-solid fa-cubes"></i></div>
+              <span class="creative-label">Web Apps</span>
+            </div>
+            <h3 class="creative-title">Dynamic Dashboards</h3>
+            <p class="creative-desc">Creating rich analytics web systems featuring interactive SVG graphs, WebSocket
+              streaming updates, and local storage state persistence. Styled with custom scrollbars and aurora ambient
+              backdrops.</p>
+            <ul class="creative-features">
+              <li>High FPS canvas chart engines</li>
+              <li>Dynamic client-side filters</li>
+              <li>Offline state preservation</li>
+            </ul>
+          </div>
+
+          <!-- Card 3: Design Systems -->
+          <div class="creative-card glass reveal" data-category="design" id="creative-card-3">
+            <div class="creative-header">
+              <div class="creative-icon-box"><i class="fa-solid fa-palette"></i></div>
+              <span class="creative-label">Design Systems</span>
+            </div>
+            <h3 class="creative-title">Design Token Libraries</h3>
+            <p class="creative-desc">Developing flexible CSS Custom Property libraries with modular theme grids, custom
+              typography configurations, and dark/light switching modes. Designed for scalable software architectures.
+            </p>
+            <ul class="creative-features">
+              <li>Fluid font scale computations</li>
+              <li>A11y contrast color algorithms</li>
+              <li>Semantic HTML5 layout matrices</li>
+            </ul>
+          </div>
+
+          <!-- Card 4: Productivity Tools -->
+          <div class="creative-card glass reveal" data-category="productivity" id="creative-card-4">
+            <div class="creative-header">
+              <div class="creative-icon-box"><i class="fa-solid fa-list-check"></i></div>
+              <span class="creative-label">Productivity</span>
+            </div>
+            <h3 class="creative-title">Task Orchestrators</h3>
+            <p class="creative-desc">Building sleek Kanban tables and drag-and-drop calendar boards. Focused on
+              maximizing visual feedback, minimizing latency, and implementing smooth transition effects on state
+              changes.</p>
+            <ul class="creative-features">
+              <li>Drag and drop layout structures</li>
+              <li>Real-time sync validation</li>
+              <li>High contrast keyboard controls</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 7: Testimonials Section -->
+    <section class="section" id="testimonials">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title">Industry Feedback</h2>
+          <p class="section-subtitle">Here is what technical leads and project advisors say about my engineering output.
+          </p>
+        </div>
+
+        <div class="testimonials-slider-container glass reveal" id="ui-testimonials-slider">
+          <span class="testimonial-quote-icon">“</span>
+
+          <div class="testimonials-track">
+            <!-- Slide 1 -->
+            <div class="testimonial-slide">
+              <div class="testimonial-card">
+                <p class="testimonial-text">
+                  "Working with this engineer during the Linear project was a fantastic experience. They delivered
+                  clean, modular CSS modules and intuitive React dashboards that reduced our layout design reviews by
+                  30%. Highly recommended for technical teams."
+                </p>
+                <div class="testimonial-rating">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+                <div class="testimonial-user">
+                  <img src="assets/images/profile.png" alt="Sarah Jenkins Avatar" class="testimonial-avatar">
+                  <div class="testimonial-meta">
+                    <h4 class="testimonial-name">Sarah Jenkins</h4>
+                    <span class="testimonial-role">Staff UX Architect, Linear Dynamics</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="testimonial-slide">
+              <div class="testimonial-card">
+                <p class="testimonial-text">
+                  "They have an exceptional grasp of user interface animations and frontend optimizations. During their
+                  Stripe Creative internship, they delivered custom Canvas modules that loaded instantly, prioritizing
+                  accessibility guidelines throughout."
+                </p>
+                <div class="testimonial-rating">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+                <div class="testimonial-user">
+                  <img src="assets/images/profile.png" alt="Marcus Chen Avatar" class="testimonial-avatar">
+                  <div class="testimonial-meta">
+                    <h4 class="testimonial-name">Marcus Chen</h4>
+                    <span class="testimonial-role">Senior Creative Director, Stripe</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="testimonial-slide">
+              <div class="testimonial-card">
+                <p class="testimonial-text">
+                  "A highly capable frontend engineer. They led our student-run open source platform team with stellar
+                  coordination. Their clean folder structures and detailed documentation practices made onboarding new
+                  developers seamless."
+                </p>
+                <div class="testimonial-rating">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+                <div class="testimonial-user">
+                  <img src="assets/images/profile.png" alt="Prof. Alan Vance Avatar" class="testimonial-avatar">
+                  <div class="testimonial-meta">
+                    <h4 class="testimonial-name">Prof. Alan Vance</h4>
+                    <span class="testimonial-role">Project Advisor, CSE Guild</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Carousel control dots -->
+          <div class="testimonial-dots"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 8: Resume & Qualifications -->
+    <section class="section" id="resume">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title">Credentials & Resume</h2>
+          <p class="section-subtitle">Review my qualifications, core skill breakdown, and industry certifications.</p>
+        </div>
+
+        <div class="resume-grid">
+          <!-- Document Mockup (Left Column) -->
+          <div class="resume-preview-container reveal">
+            <div class="resume-paper-mockup" id="resume-mockup">
+              <div class="mock-header">
+                <h3 class="mock-name">DEVELOPER.IO</h3>
+                <span class="mock-title">Frontend Developer &amp; UI/UX Architect</span>
+              </div>
+              <div class="mock-section">
+                <h4 class="mock-sec-title">Core Skills</h4>
+                <div class="mock-lines">
+                  <div class="mock-line mock-line-medium"></div>
+                  <div class="mock-line mock-line-short"></div>
+                </div>
+              </div>
+              <div class="mock-section">
+                <h4 class="mock-sec-title">Work Experience</h4>
+                <div class="mock-experience-item">
+                  <span class="mock-exp-role">Creative Technologist Intern</span>
+                  <span class="mock-exp-company">Stripe Creative Labs &bull; 2025</span>
+                </div>
+                <div class="mock-experience-item">
+                  <span class="mock-exp-role">Frontend UI Developer</span>
+                  <span class="mock-exp-company">Linear Dynamics Lab &bull; 2024</span>
+                </div>
+              </div>
+              <div class="mock-section">
+                <h4 class="mock-sec-title">Education</h4>
+                <div class="mock-experience-item">
+                  <span class="mock-exp-role">B.Tech in Computer Science</span>
+                  <span class="mock-exp-company">TIT &bull; Class of 2027</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Certifications & download (Right Column) -->
+          <div class="resume-content-info reveal">
+            <p class="resume-summary-text">
+              My structured resume outlines my educational credentials, technical competencies, projects, and work
+              experience. Download the full PDF for a comprehensive review of my background.
+            </p>
+
+            <h3 class="footer-title">Certifications &amp; Accreditation</h3>
+            <div class="certifications-list">
+              <!-- Cert 1 -->
+              <div class="cert-card glass">
+                <div class="cert-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                <div class="cert-details">
+                  <h4 class="cert-title">Certified React Native Developer</h4>
+                  <span class="cert-issuer">Meta Developer Circles &bull; 2025</span>
+                </div>
+              </div>
+              <!-- Cert 2 -->
+              <div class="cert-card glass">
+                <div class="cert-icon"><i class="fa-solid fa-award"></i></div>
+                <div class="cert-details">
+                  <h4 class="cert-title">Advanced Interaction Design Certificate</h4>
+                  <span class="cert-issuer">Design Lab International &bull; 2024</span>
+                </div>
+              </div>
+              <!-- Cert 3 -->
+              <div class="cert-card glass">
+                <div class="cert-icon"><i class="fa-solid fa-circle-check"></i></div>
+                <div class="cert-details">
+                  <h4 class="cert-title">Advanced Data Structures & Algorithms</h4>
+                  <span class="cert-issuer">LeetCode Guild Standard &bull; 2024</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="resume-actions">
+              <a href="assets/documents/resume.pdf" class="btn btn-primary btn-magnetic" id="resume-download-action"
+                download>
+                <span class="btn-inner"><i class="fa-solid fa-download" style="margin-right: 8px;"></i> Download Full
+                  Resume (PDF)</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 9: Contact Form -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title">Initiate Connection</h2>
+          <p class="section-subtitle">Let's discuss project opportunities, internship roles, or technical
+            collaborations.</p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Info Column -->
+          <div class="contact-info reveal">
+            <h3 class="contact-info-title">Contact Channels</h3>
+            <p class="contact-info-desc">
+              Have an opening on your team, a project that needs a clean interface, or a technical question? Reach out
+              using the form, or connect through my social profiles.
+            </p>
+
+            <div class="contact-details-list">
+              <div class="contact-detail-item">
+                <div class="contact-detail-icon"><i class="fa-solid fa-envelope"></i></div>
+                <div class="contact-detail-content">
+                  <span class="contact-detail-lbl">Email</span>
+                  <span class="contact-detail-val">hello@developer.io</span>
+                </div>
+              </div>
+              <div class="contact-detail-item">
+                <div class="contact-detail-icon"><i class="fa-solid fa-location-dot"></i></div>
+                <div class="contact-detail-content">
+                  <span class="contact-detail-lbl">Location</span>
+                  <span class="contact-detail-val">Bengaluru, Karnataka, India</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Social Media Buttons -->
+            <div class="contact-socials">
+              <a href="https://linkedin.com" target="_blank" class="social-circle-btn btn-magnetic" id="social-linkedin"
+                aria-label="LinkedIn Profile">
+                <i class="fa-brands fa-linkedin-in"></i>
+              </a>
+              <a href="https://github.com" target="_blank" class="social-circle-btn btn-magnetic" id="social-github"
+                aria-label="GitHub Profile">
+                <i class="fa-brands fa-github"></i>
+              </a>
+              <a href="https://dribbble.com" target="_blank" class="social-circle-btn btn-magnetic" id="social-dribbble"
+                aria-label="Dribbble Design Profile">
+                <i class="fa-brands fa-dribbble"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Form Column -->
+          <div class="contact-form-container glass reveal">
+            <!-- Actual interactive Form -->
+            <form class="contact-form" id="ui-contact-form" novalidate>
+              <div class="form-group">
+                <label for="form-name" class="form-label">Full Name</label>
+                <input type="text" id="form-name" class="form-input" placeholder="e.g. John Doe">
+                <span class="error-message">Name is required</span>
+              </div>
+
+              <div class="form-group">
+                <label for="form-email" class="form-label">Email Address</label>
+                <input type="email" id="form-email" class="form-input" placeholder="e.g. john@example.com">
+                <span class="error-message">Enter a valid email address</span>
+              </div>
+
+              <div class="form-group">
+                <label for="form-message" class="form-label">Message Content</label>
+                <textarea id="form-message" class="form-textarea"
+                  placeholder="Tell me about your project or opportunity..."></textarea>
+                <span class="error-message">Message cannot be empty</span>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-magnetic" style="align-self: flex-start;"
+                id="form-submit-btn">
+                <span class="btn-inner">Send Transmission <i class="fa-solid fa-paper-plane"
+                    style="margin-left: 8px;"></i></span>
+              </button>
+            </form>
+
+            <!-- Submission Success Modal inside form box -->
+            <div class="form-success-card">
+              <div class="success-icon">
+                <i class="fa-solid fa-check"></i>
+              </div>
+              <h3 class="success-title">Transmission Received</h3>
+              <p class="success-desc">
+                Your message has been sent successfully. I will review it and get back to you shortly.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 10. Footer Section -->
+  <footer class="footer" id="ui-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="logo" id="footer-logo">
+          <div class="logo-dot"></div>
+          DEVELOPER<span>.IO</span>
+        </a>
+        <p class="footer-desc">Creating modern web interfaces and premium SaaS experiences for design-focused software
+          organizations.</p>
+      </div>
+
+      <div class="footer-column">
+        <h3 class="footer-title">Navigation</h3>
+        <ul class="footer-links">
+          <li><a href="#home" class="footer-link">Home</a></li>
+          <li><a href="#about" class="footer-link">About</a></li>
+          <li><a href="#skills" class="footer-link">Skills</a></li>
+          <li><a href="#projects" class="footer-link">Projects</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h3 class="footer-title">Connect</h3>
+        <ul class="footer-links">
+          <li><a href="https://github.com" target="_blank" class="footer-link">GitHub</a></li>
+          <li><a href="https://linkedin.com" target="_blank" class="footer-link">LinkedIn</a></li>
+          <li><a href="https://dribbble.com" target="_blank" class="footer-link">Dribbble</a></li>
+          <li><a href="mailto:hello@developer.io" class="footer-link">Email</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p class="copyright">&copy; 2026 Developer.IO. All rights reserved. Designed for design-focused technical teams.
+      </p>
+      <ul class="footer-meta-links">
+        <li><a href="#" class="footer-meta-link">Privacy Policy</a></li>
+        <li><a href="#" class="footer-meta-link">Terms of Service</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <!-- 11. Back to Top Floating Arrow -->
+  <button class="back-to-top" id="ui-back-to-top" aria-label="Scroll to top of page">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- Core Javascript Module Connections -->
+  <script src="js/cursor.js"></script>
+  <script src="js/magnetic.js"></script>
+  <script src="js/typing.js"></script>
+  <script src="js/particles.js"></script>
+  <script src="js/slider.js"></script>
+  <script src="js/form.js"></script>
+  <script src="js/main.js"></script>
+</body>
+
+</html>

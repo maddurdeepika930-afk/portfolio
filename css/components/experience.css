@@ -1,0 +1,208 @@
+/* Experience Journey CSS */
+.experience-timeline {
+  position: relative;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem 0;
+}
+
+/* Central vertical track line */
+.experience-timeline::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 2px;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 9999px;
+  z-index: 1;
+}
+
+/* Scroll filling path overlay */
+.experience-progress-line {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 2px;
+  height: 0%; /* Dynamic fill via JS scrolling */
+  background: linear-gradient(180deg, var(--primary), var(--secondary), var(--accent));
+  box-shadow: 0 0 8px var(--primary);
+  border-radius: 9999px;
+  z-index: 2;
+  transition: height 0.1s ease-out;
+}
+
+.experience-block {
+  position: relative;
+  margin-bottom: 4rem;
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  z-index: 3;
+}
+
+.experience-block:last-child {
+  margin-bottom: 0;
+}
+
+/* Alternating sides layout */
+.experience-block-left {
+  flex-direction: row-reverse;
+}
+
+.experience-item {
+  width: 44%;
+  position: relative;
+}
+
+/* Middle glowing node indicator */
+.experience-node {
+  position: absolute;
+  top: 24px;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--bg-color);
+  border: 4px solid rgba(255, 255, 255, 0.15);
+  z-index: 5;
+  transition: all 0.5s ease;
+}
+
+/* Active node glowing details */
+.experience-block.active-node .experience-node {
+  border-color: var(--secondary);
+  box-shadow: 0 0 15px var(--secondary);
+  transform: translate(-50%, -50%) scale(1.25);
+}
+
+.experience-card {
+  padding: 2.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  position: relative;
+}
+
+.experience-card::before {
+  content: '';
+  position: absolute;
+  top: 20px;
+  width: 14px;
+  height: 14px;
+  background: inherit;
+  border-top: 1px solid inherit;
+  border-left: 1px solid inherit;
+  transform: rotate(45deg);
+  z-index: -1;
+}
+
+/* Connective card triangle offsets */
+.experience-block-right .experience-card::before {
+  left: -8px;
+  border-color: transparent transparent var(--card-border) var(--card-border);
+  background: var(--bg-color);
+  transform: rotate(45deg);
+  display: none; /* Hide default triangles, rely on glass borders */
+}
+
+.experience-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.experience-title-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.experience-role {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--text);
+  line-height: 1.3;
+}
+
+.experience-company {
+  font-size: 0.95rem;
+  font-family: var(--font-alt);
+  font-weight: 600;
+  color: var(--glow);
+  margin-top: 2px;
+}
+
+.experience-duration {
+  font-size: 0.8rem;
+  font-family: var(--font-sans);
+  color: var(--text-muted);
+  background: rgba(255, 255, 255, 0.04);
+  padding: 0.3rem 0.8rem;
+  border-radius: 9999px;
+  border: 1px solid var(--card-border);
+}
+
+.experience-desc {
+  font-size: 0.95rem;
+  color: var(--text-muted);
+  line-height: 1.7;
+}
+
+.experience-achievements {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  padding-left: 0.5rem;
+}
+
+.experience-achievements li {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  position: relative;
+  padding-left: 1.25rem;
+}
+
+.experience-achievements li::before {
+  content: '→';
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: var(--accent);
+  font-weight: bold;
+}
+
+/* Responsive Experience Styles */
+@media (max-width: 768px) {
+  .experience-timeline::before {
+    left: 20px;
+  }
+  
+  .experience-progress-line {
+    left: 20px;
+  }
+  
+  .experience-block {
+    flex-direction: row;
+    margin-bottom: 3rem;
+  }
+  
+  .experience-item {
+    width: calc(100% - 50px);
+    margin-left: 40px;
+  }
+  
+  .experience-node {
+    left: 20px;
+  }
+  
+  .experience-block.active-node .experience-node {
+    transform: translate(-50%, -50%) scale(1.1);
+  }
+}

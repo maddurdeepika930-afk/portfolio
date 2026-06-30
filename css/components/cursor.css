@@ -1,0 +1,75 @@
+/* Custom Interactive Cursor */
+
+/* Hide cursor on desktop devices with pointer support */
+@media (pointer: fine) {
+  body {
+    cursor: none;
+  }
+  
+  a, button, .btn, .filter-btn, .about-tab-btn, .skill-orb, .social-circle-btn, .timeline-dot {
+    cursor: none !important;
+  }
+  
+  .custom-cursor {
+    display: block;
+  }
+}
+
+/* Default disabled for touch/mobile devices */
+.custom-cursor {
+  display: none;
+  pointer-events: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  transform: translate(-50%, -50%);
+  z-index: 9999;
+}
+
+.cursor-dot {
+  width: 8px;
+  height: 8px;
+  background-color: var(--glow);
+  border-radius: 50%;
+  position: fixed;
+  pointer-events: none;
+  z-index: 10000;
+  transform: translate(-50%, -50%);
+  transition: width 0.1s, height 0.1s, background-color 0.3s;
+}
+
+.cursor-ring {
+  width: 40px;
+  height: 40px;
+  border: 1.5px solid var(--primary);
+  border-radius: 50%;
+  position: fixed;
+  pointer-events: none;
+  z-index: 9999;
+  transform: translate(-50%, -50%);
+  transition: width 0.3s, height 0.3s, border-color 0.3s, background-color 0.3s;
+  box-shadow: 0 0 10px rgba(99, 102, 241, 0.2);
+}
+
+/* Hover state expansion */
+.custom-cursor.hover .cursor-dot {
+  width: 6px;
+  height: 6px;
+  background-color: var(--accent);
+}
+
+.custom-cursor.hover .cursor-ring {
+  width: 65px;
+  height: 65px;
+  border-color: var(--accent);
+  background-color: rgba(236, 72, 153, 0.05);
+  box-shadow: 0 0 20px rgba(236, 72, 153, 0.3);
+}
+
+/* Click state shrink */
+.custom-cursor.active .cursor-ring {
+  width: 30px;
+  height: 30px;
+  background-color: rgba(99, 102, 241, 0.15);
+  border-color: var(--glow);
+}

@@ -1,0 +1,180 @@
+/* Creative Showcase CSS */
+.creative-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2.5rem;
+}
+
+.creative-card {
+  padding: 3rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  position: relative;
+  overflow: hidden;
+  height: 100%;
+}
+
+/* Glowing design accents on the corners */
+.creative-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(
+    400px circle at var(--mouse-x, 50%) var(--mouse-y, 50%),
+    rgba(139, 92, 246, 0.08),
+    transparent 60%
+  );
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  pointer-events: none;
+}
+
+.creative-card:hover::before {
+  opacity: 1;
+}
+
+/* Card Header elements */
+.creative-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.creative-icon-box {
+  width: 54px;
+  height: 54px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid var(--card-border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  color: var(--primary);
+  transition: var(--transition-normal);
+}
+
+/* Distinct theme colors for various categories */
+.creative-card[data-category="ai"] .creative-icon-box {
+  color: var(--accent);
+  border-color: rgba(236, 72, 153, 0.2);
+}
+
+.creative-card[data-category="web"] .creative-icon-box {
+  color: var(--glow);
+  border-color: rgba(56, 189, 248, 0.2);
+}
+
+.creative-card[data-category="design"] .creative-icon-box {
+  color: var(--primary);
+  border-color: rgba(99, 102, 241, 0.2);
+}
+
+.creative-card[data-category="productivity"] .creative-icon-box {
+  color: var(--secondary);
+  border-color: rgba(139, 92, 246, 0.2);
+}
+
+/* Hover effects for categories */
+.creative-card:hover .creative-icon-box {
+  transform: translateY(-3px) scale(1.05);
+  background: rgba(255, 255, 255, 0.05);
+  box-shadow: 0 5px 15px rgba(255, 255, 255, 0.05);
+}
+
+.creative-card[data-category="ai"]:hover .creative-icon-box {
+  box-shadow: 0 0 20px rgba(236, 72, 153, 0.25);
+  border-color: var(--accent);
+}
+
+.creative-card[data-category="web"]:hover .creative-icon-box {
+  box-shadow: 0 0 20px rgba(56, 189, 248, 0.25);
+  border-color: var(--glow);
+}
+
+.creative-card[data-category="design"]:hover .creative-icon-box {
+  box-shadow: 0 0 20px rgba(99, 102, 241, 0.25);
+  border-color: var(--primary);
+}
+
+.creative-card[data-category="productivity"]:hover .creative-icon-box {
+  box-shadow: 0 0 20px rgba(139, 92, 246, 0.25);
+  border-color: var(--secondary);
+}
+
+.creative-label {
+  font-family: var(--font-alt);
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--text-muted);
+}
+
+.creative-title {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--text);
+  margin-top: 0.5rem;
+}
+
+.creative-desc {
+  font-size: 0.95rem;
+  color: var(--text-muted);
+  line-height: 1.7;
+}
+
+/* Feature bullet indicators */
+.creative-features {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-top: auto;
+}
+
+.creative-features li {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.creative-features li::before {
+  content: '';
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background-color: var(--glow);
+}
+
+.creative-card[data-category="ai"] .creative-features li::before {
+  background-color: var(--accent);
+}
+
+.creative-card[data-category="web"] .creative-features li::before {
+  background-color: var(--glow);
+}
+
+.creative-card[data-category="design"] .creative-features li::before {
+  background-color: var(--primary);
+}
+
+.creative-card[data-category="productivity"] .creative-features li::before {
+  background-color: var(--secondary);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .creative-grid {
+    grid-template-columns: 1fr;
+  }
+  .creative-card {
+    padding: 2rem;
+  }
+}

@@ -1,0 +1,132 @@
+/* Testimonials CSS */
+.testimonials-slider-container {
+  max-width: 800px;
+  margin: 0 auto;
+  position: relative;
+  overflow: hidden;
+  padding: 2rem 0;
+}
+
+.testimonials-track {
+  display: flex;
+  transition: transform 0.6s cubic-bezier(0.25, 1, 0.5, 1);
+  width: 100%;
+}
+
+.testimonial-slide {
+  min-width: 100%;
+  padding: 0 1rem;
+  box-sizing: border-box;
+}
+
+.testimonial-card {
+  padding: 3rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  text-align: center;
+  position: relative;
+}
+
+/* Quote icons */
+.testimonial-quote-icon {
+  font-size: 3rem;
+  line-height: 1;
+  color: var(--primary);
+  opacity: 0.15;
+  font-family: var(--font-display);
+  position: absolute;
+  top: 20px;
+  left: 30px;
+  pointer-events: none;
+}
+
+.testimonial-text {
+  font-size: 1.15rem;
+  color: var(--text);
+  line-height: 1.8;
+  font-style: italic;
+  position: relative;
+  z-index: 2;
+}
+
+/* User profile inside cards */
+.testimonial-user {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.testimonial-avatar {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  border: 2px solid var(--secondary);
+  box-shadow: 0 0 10px rgba(139, 92, 246, 0.3);
+  object-fit: cover;
+}
+
+.testimonial-meta {
+  text-align: left;
+}
+
+.testimonial-name {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.testimonial-role {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  font-family: var(--font-alt);
+}
+
+/* Ratings */
+.testimonial-rating {
+  display: flex;
+  justify-content: center;
+  gap: 0.25rem;
+  color: #fbbf24; /* Amber star color */
+  font-size: 1rem;
+}
+
+/* Carousel indicators */
+.testimonial-dots {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-top: 2rem;
+}
+
+.testimonial-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid var(--card-border);
+  cursor: pointer;
+  transition: var(--transition-normal);
+}
+
+.testimonial-dot:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+.testimonial-dot.active {
+  background: var(--glow);
+  box-shadow: 0 0 10px var(--glow);
+  width: 25px;
+  border-radius: 5px;
+}
+
+/* Responsive testimonial cards */
+@media (max-width: 576px) {
+  .testimonial-card {
+    padding: 2rem 1.5rem;
+  }
+  .testimonial-text {
+    font-size: 1rem;
+  }
+}
